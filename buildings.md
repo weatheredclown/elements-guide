@@ -12,7 +12,7 @@ Press <kbd>B</kbd>, choose a building, then choose a lit hex. There's one buildi
 | **Harvester** | 6 | 1 | Gathers one element from its hex, usually 4 to 7 a turn. Point at a hex to see how much |
 | **Mine** | 10 | 2 | Digs 16 a turn from a **surveyed** deposit, until it runs out. More from deeper layers |
 | **Farm** | 6 | 1 | 6 Food a turn from bare dirt. [Sparse worlds](setup.md#world-type) only |
-| **Road** | 2 (and 2 Road) | none | Joins more land to the city, and speeds up movement |
+| **Road** | 2 (and 2 Road) | none | Joins more land to the city, and speeds up movement. Can go under your own buildings |
 | **Warehouse** | 8 | none | Stores 30 more of one element |
 | **Workshop** | 14 | 2 | +4 a turn to whatever the city is making |
 | **Refinery** | 18 | 2 | Runs a recipe you've found: up to 4 a turn |

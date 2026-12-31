@@ -4,9 +4,15 @@ Everyone starts at peace. Press <kbd>P</kbd> to see the other races, what you kn
 
 ![The Diplomacy window](images/diplomacy.jpg)
 
+## Meeting a race
+
+You start out knowing nobody. You've **met** a race once either of you sees a unit or city of the other's, and it counts for both of you from then on. Until then you can't trade, make offers or declare war, so send a Scout out early.
+
+Once your Scout has found one of their cities, take it there (into the city, or beside it) and press <kbd>O</kbd> to **open relations**. You both get **10 ties**. It works once between any two races, whoever calls first, and not while you're at war.
+
 ## Ties
 
-**Ties** measure how close two races are, from 0 to 200. Trade builds them. Nothing else does.
+**Ties** measure how close two races are, from 0 to 200. Trade builds them. The only other thing that does is a Scout opening relations, once.
 
 | Ties | What they allow |
 |---|---|

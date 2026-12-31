@@ -21,6 +21,8 @@ Throwers, Lancers and Colossi need a **Barracks**, and the right technology: *Ba
 
 It can also **forage** (<kbd>G</kbd>): it gathers Food near your nearest city and brings it in, 3 a trip, over and over by itself. It uses hexes in your land or unclaimed ones, up to 5 hexes from the city, and needs no Harvester and none of the city's people. It carries on until you give it another order.
 
+It's your envoy as well. Take it into another race's city, or right beside it, and press <kbd>O</kbd> to [open relations](diplomacy.md#meeting-a-race): **+10 ties** each way. It works once with each race, and the Scout isn't used up.
+
 **Colonist.** Founds a city with <kbd>F</kbd>, and is used up by it. The site must be at least 4 hexes from every other city, and not on another race's land. The new city starts with 1 person and 4 Food, so it needs a food Harvester quickly, or a Scout foraging for it.
 
 **Prospector.** The most versatile unit in the game:
