@@ -1,0 +1,12 @@
+title: "Elements: the player's guide"
+description: How to play Elements, a strategy game where every race makes the world mean something different.
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-titles-from-headings
+  - jekyll-default-layout
+relative_links:
+  enabled: true
+  collections: false

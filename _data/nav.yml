@@ -1,0 +1,24 @@
+- title: Start here
+  pages:
+    - { name: Contents, url: / }
+    - { name: Getting started, url: /getting-started.html }
+    - { name: Elements and roles, url: /elements.html }
+    - { name: Strategy, url: /strategy.html }
+- title: The rules
+  pages:
+    - { name: Cities, url: /cities.html }
+    - { name: Buildings, url: /buildings.html }
+    - { name: Units, url: /units.html }
+    - { name: "Ground, roads and walls", url: /ground.html }
+    - { name: Research and chemistry, url: /research.html }
+    - { name: Diplomacy and trade, url: /diplomacy.html }
+    - { name: War, url: /war.html }
+    - { name: Rulers and ancient sites, url: /rulers.html }
+    - { name: How to win, url: /winning.html }
+- title: Also useful
+  pages:
+    - { name: The five races, url: /races.html }
+    - { name: Setting up a game, url: /setup.html }
+    - { name: Playing together, url: /multiplayer.html }
+    - { name: Controls, url: /controls.html }
+    - { name: Questions, url: /faq.html }

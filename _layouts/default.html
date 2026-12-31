@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.url == "/" or page.url == "/index.html" %}{{ site.title }}{% else %}{{ page.title }} | Elements{% endif %}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="icon" href="{{ '/assets/icon.png' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/guide.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<div class="wrap">
+<nav aria-label="Guide">
+<a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/icon.png' | relative_url }}" alt="" width="36" height="36">Elements</a>
+<details id="menu" open><summary>Pages</summary>
+{% for group in site.data.nav %}<h2>{{ group.title }}</h2>
+<ul>{% for p in group.pages %}<li><a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.name }}</a></li>{% endfor %}</ul>
+{% endfor %}</details>
+</nav>
+<script>if (window.matchMedia('(max-width: 860px)').matches) document.getElementById('menu').removeAttribute('open');</script>
+<main id="main">
+{{ content }}
+</main>
+</div>
+</body>
+</html>
