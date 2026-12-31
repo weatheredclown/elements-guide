@@ -4,7 +4,7 @@ You begin with one city of two people, a **Scout**, a **Prospector** and a **Col
 
 ## Before turn one: choose what things are
 
-As the game opens, your people meet the elements around their home. For each one, you choose a **role**: Food, Build, Living and so on. **You can't change a role once it's chosen.**
+As the game opens, your people meet the elements around their home. For each one, you choose a **role**: Food, Build, Living and so on. **You can't change a role later.** (There's an Undo button for a wrong click, but it goes away with your next order.)
 
 ![First contact with a new element](images/first-contact.jpg)
 

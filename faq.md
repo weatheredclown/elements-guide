@@ -31,7 +31,7 @@ You're at peace. Declare war first, in Diplomacy (<kbd>P</kbd>).
 ## Elements
 
 **Can I change a role?**
-No. That's what makes the choice matter.
+Only straight away. An **Undo** button (<kbd>Z</kbd>) takes back your last choice, until you do something else such as moving a unit or building. After that it's permanent, and that's what makes the choice matter.
 
 **I've no Fuel (or Tech, or Money) anywhere near me. What now?**
 Found a city near some, trade for it, or [make it in a Refinery](research.md#chemistry). A city centre gathers a little Fuel and Tech once you have the role, even if there's none nearby.

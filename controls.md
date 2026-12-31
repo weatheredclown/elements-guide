@@ -33,6 +33,7 @@ They're all in one window, with tabs along the top.
 | <kbd>Tab</kbd> | Show surveyed deposits |
 | <kbd>U</kbd> | Show where soldiers are supplied |
 | <kbd>M</kbd> | The whole map |
+| <kbd>Z</kbd> | Undo the role you just chose, until your next order |
 | Click an element in the top bar | Blink everywhere you know it is |
 
 ## In a city

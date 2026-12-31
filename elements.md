@@ -22,7 +22,7 @@ Everything you meet after your nine roles are filled is **inert** to you. That d
 
 ## Rules for choosing
 
-- **It's permanent.** One element to a role, for the whole game.
+- **It's permanent.** One element to a role, for the whole game. If you click the wrong one, an **Undo** button (<kbd>Z</kbd>) takes back your last choice, until you give your next order.
 - **You're asked at first contact**: walking onto it or beside it, settling near it, digging it up, making it in a Lab, or being sold it.
 - **You can't make the ground you're standing on your Barrier.**
 - **Toxic and Barrier fall on you if you put them off.** When one of them is the only role left, the next element takes it whether it's convenient or not.
