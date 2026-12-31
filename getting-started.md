@@ -19,7 +19,7 @@ You start with 12 of each useful element you choose at home. [Elements and roles
 
 ## Your first ten turns
 
-1. **Build a Harvester on your Food.** Two people eat 4 Food a turn, and your city centre gathers only 2. Pick the hex with the biggest number: a Harvester brings in that number **plus 3**.
+1. **Build a Harvester on your Food.** Two people eat 4 Food a turn, and your city centre gathers only 3. Pick the hex with the biggest number: a Harvester brings in that number **plus 3**.
 2. **Send the Scout out.** You need more elements, and somewhere to put your second city.
 3. **Walk the Colonist to a good spot and press <kbd>F</kbd>.** It must be at least 4 hexes from any other city. Look for plenty of Food, with Build close by. Don't keep the Colonist waiting for the perfect place: a city founded now is worth more than a slightly better one in ten turns.
 4. **Build a House.** A new city holds only 3 people. A House costs 8 Build, holds 3 more and needs no workers.

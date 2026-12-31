@@ -6,7 +6,7 @@ A city is a centre, the land around it, and the buildings on that land. Press <k
 
 ## What the centre gives
 
-Every turn, for free: **2 Food, 2 Build, 1 Living, 1 Fuel, 1 Tech**. (Only for roles you've already chosen.) It gives no Road or Money.
+Every turn, for free: **3 Food, 2 Build, 1 Living, 1 Fuel, 1 Tech**. (Only for roles you've already chosen.) It gives no Road or Money.
 
 It also houses **3 people** and stores **15 of each element**.
 
@@ -23,7 +23,7 @@ The bar needs **8, plus 4 for each person already there**. So going from 2 peopl
 
 The city panel tells you which of the four is missing. If it won't grow, look there first.
 
-**A new city can't grow by itself.** Its centre gives 2 Food and its one person eats 2. Build a Food Harvester, or bring Food in: a **Scout** can [forage](units.md#peaceful-units) for it, and a **Carrier** can bring what another city has spare. That's enough to add people, but to keep them fed you'll need more Food coming in every turn.
+**A new city grows a second person by itself, but can't keep them.** The centre gives 3 Food and two people eat 4, so use that second person to get Food coming in, or they'll go hungry and you'll be back to one. Build a Food Harvester, or bring Food in: a **Scout** can [forage](units.md#peaceful-units) for it, and a **Carrier** can bring what another city has spare. That adds people too, but to keep them fed you'll need more Food coming in every turn.
 
 **If Food runs out**, the bar empties, and every second hungry turn the city loses a person. A starving city will even eat its own walls and buildings, if they're made of its Food.
 

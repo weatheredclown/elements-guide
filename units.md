@@ -27,7 +27,7 @@ It can also **forage** (<kbd>G</kbd>): it gathers Food near your nearest city an
 
 - **Survey** (<kbd>E</kbd>): shows what's under this hex and the ones around it
 - **Mine** (<kbd>R</kbd>): digs a mine here, for 6 Build
-- **Pave** (<kbd>V</kbd>): lays a road on the next hex, even outside your land
+- **Pave** (<kbd>V</kbd>): lays a road on this hex (press it twice) or one beside it, even outside your land
 - **Bridge**: right-click a Barrier hex beside it. Costs 12 of your Road element
 - **Salvage**: right-click an enemy building, road or wall beside it, during a war, to strip it for materials
 
