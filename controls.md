@@ -53,7 +53,7 @@ They're all in one window, with tabs along the top.
 | <kbd>E</kbd> | Survey (Prospector) |
 | <kbd>R</kbd> | Dig a mine (Prospector) |
 | <kbd>V</kbd> | Pave a road (Prospector) |
-| <kbd>Q</kbd> | Hold here, dug in |
+| <kbd>Q</kbd> | Hold here, dug in. When it isn't your turn: stop a unit that's on its way, before it walks on |
 
 ## Touch (Android)
 

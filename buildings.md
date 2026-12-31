@@ -10,7 +10,7 @@ Press <kbd>B</kbd>, choose a building, then choose a lit hex. There's one buildi
 |---|---|---|---|
 | **House** | 8 | none | Room for 3 more people |
 | **Harvester** | 6 | 1 | Gathers one element from its hex: the hex's amount **+ 3** a turn |
-| **Mine** | 10 | 2 | Digs up to 3 a turn from a **surveyed** deposit, until it runs out |
+| **Mine** | 10 | 2 | Digs 16 a turn from a **surveyed** deposit, until it runs out. More from deeper layers |
 | **Farm** | 6 | 1 | 6 Food a turn from bare dirt. [Sparse worlds](setup.md#world-type) only |
 | **Road** | 2 (and 2 Road) | none | Joins more land to the city, and speeds up movement |
 | **Warehouse** | 8 | none | Stores 30 more of one element |
@@ -39,9 +39,11 @@ Press <kbd>B</kbd>, choose a building, then choose a lit hex. There's one buildi
 
 ## Good to know
 
-**Harvesters usually beat Mines.** On a hex with 3 of an element, a Harvester gathers 6 a turn with one person, for ever. A Mine digs 3 with two people, and runs out. Mine when what you need isn't on the surface.
+**Harvesters are steady, Mines are quick.** On a hex with 3 of an element, a Harvester gathers 6 a turn with one person, for ever. A Mine digs 16 with two people, so 8 each, but it runs out. Most deposits hold between 40 and 300. Mine for something you need a lot of soon, or can't find on the surface.
 
-**Mines dig from the top down.** There are three layers. You can reach the first from the start, the second with *Deep Drilling*, and the third with *Core Tapping*. A Prospector standing on the spot can also dig a mine (<kbd>R</kbd>), for only 6 Build.
+**Give a Mine somewhere to put it.** A city keeps only 15 of each element, and a Mine leaves in the ground whatever won't fit. Build a Warehouse for it, or spend as you dig. (Spare Food is never wasted: it makes the city grow.)
+
+**Mines dig from the top down.** There are three layers. You can reach the first from the start, the second with *Deep Drilling* (20 a turn), and the third with *Core Tapping* (24 a turn). A Prospector standing on the spot can also dig a mine (<kbd>R</kbd>), for only 6 Build.
 
 **Every building can be robbed.** Buildings are made of your Build element. If that's somebody's Food, their Prospectors will be glad to come and eat your houses when you're at war.
 

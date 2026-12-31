@@ -42,7 +42,7 @@ What the walls are *made of* matters too. See [walls](ground.md#walls-and-buildi
 
 ## Supply
 
-Soldiers are supplied within **3 hexes** of your network of buildings and roads, within **6** of a **Depot**, or within 3 of a **Fort**. A pact partner's land counts as well. Press <kbd>U</kbd> to see it on the map.
+Soldiers are supplied within **3 hexes** of your connected buildings and roads, within **6** of a **Depot**, or within 3 of a **Fort**. A pact partner's land counts as well. Press <kbd>U</kbd> to see it on the map.
 
 ![Where your soldiers are supplied](images/supply.jpg)
 

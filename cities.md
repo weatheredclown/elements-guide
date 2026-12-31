@@ -59,9 +59,9 @@ Units also need their Fuel, Living and people when they're finished. If somethin
 
 **Rush** (<kbd>G</kbd>) finishes the work now, for 1 Money for each point still to do.
 
-## Land and the network
+## Land and staying connected
 
-Buildings go in the city's own land, and must **join the network**: beside the centre, another building, or a road that's connected. A new building also claims the unclaimed land around it, so a city spreads as you build.
+Buildings go in the city's own land, and must be **connected to town**: beside the centre, another building, or a road that's connected. A new building also claims the unclaimed land around it, so a city spreads as you build.
 
 If a building gets cut off, for example by enemy soldiers standing on the road to it, it stops working until it's joined up again.
 

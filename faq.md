@@ -12,7 +12,7 @@ Growing takes 1 Living as well. Check that you have some. If you've been trainin
 There's nobody free, or there's nothing for it to do. Open Jobs (<kbd>J</kbd>) and click the building to staff it first.
 
 **Why can't I build there?**
-It has to join your network. Pave a road to it first, or build something in between.
+It has to be connected to your town. Pave a road to it first, or build something in between.
 
 **It says a unit is ready but waiting.**
 It's built, but the city lacks the Fuel, Living or people it needs to leave. The message says which.
@@ -55,9 +55,9 @@ Look at **Wins**. For a Concord, break up the trade: go to war with a member of 
 | Word | Meaning |
 |---|---|
 | **Role** | What an element is to your race. There are nine |
+| **Connected to town** | Joined to the city's centre by buildings and roads |
 | **Imprinting** | Giving an element its role, at first contact |
 | **Inert** | An element that has no role for you |
-| **Network** | Your centre, buildings and roads, where they're joined up |
 | **Ties** | How close two races are, through trade |
 | **Seat** | A race's first city |
 | **Vassal** | A race whose seat has been taken |

@@ -7,12 +7,12 @@ Press <kbd>T</kbd> to choose one. There are eight, and you can learn all of them
 | Technology | Cost | Needs | What you get |
 |---|---|---|---|
 | **Toxin Scrubbing** | 25 | | Scrubbers. Carriers can haul your poison safely |
-| **Deep Drilling** | 30 | | Mines reach the second layer |
+| **Deep Drilling** | 30 | | Mines reach the second layer, and dig 20 a turn there |
 | **Masonry** | 35 | | Ramparts and Forts |
 | **Ballistics** | 40 | | Throwers, and the buildings that arm them |
 | **Pathfinding** | 45 | | +1 move for every unit |
 | **Alloy Arms** | 50 | Masonry | Lancers |
-| **Core Tapping** | 90 | Deep Drilling | Mines reach the third layer. Colossi |
+| **Core Tapping** | 90 | Deep Drilling | Mines reach the third layer, and dig 24 a turn there. Colossi |
 | **Transmutation** | 120 | Core Tapping, Toxin Scrubbing | Scrubbers turn poison into Food |
 
 All eight cost 435 research. Each is worth 2 score, and **10 if you're the first race to learn it**.

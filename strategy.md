@@ -18,7 +18,7 @@ Advice rather than rules. It all follows from the numbers on the other pages.
 
 **Put Harvesters on the best hexes.** Every Harvester gets +3 whatever the hex. A hex with 1 gives 4, and one with 3 gives 6: half as much again, from the same worker.
 
-**Use roads to reach further.** A road costs 2 Build, 2 Road and no workers. If the best Food in sight is one hex beyond your network, pave towards it.
+**Use roads to reach further.** A road costs 2 Build, 2 Road and no workers. If the best Food in sight is one hex beyond your town, pave towards it.
 
 **A full store is wasted work.** If something shows **MAX**, its Harvesters have stopped. Spend it, sell it, or build a Warehouse. Or put a different job first in Jobs (<kbd>J</kbd>).
 
