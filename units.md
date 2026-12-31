@@ -30,6 +30,7 @@ It can also **forage** (<kbd>G</kbd>): it gathers Food near your nearest city an
 - **Pave** (<kbd>V</kbd>): lays a road on this hex (press it twice) or one beside it, even outside your land
 - **Bridge**: right-click a Barrier hex beside it. Costs 12 of your Road element
 - **Salvage**: right-click an enemy building, road or wall beside it, during a war, to strip it for materials
+- **Take down your own building** (<kbd>X</kbd>, twice): stand on it once nobody works there. If it has workers, click the building and stand it down first. You get its material back, 4 a turn
 
 **Carrier.** Runs a route between two cities by itself, with up to 10 of something. Between your own cities, it takes what one has spare to where it's wanted. To another race's city, it [trades](diplomacy.md#trade).
 
