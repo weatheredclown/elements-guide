@@ -9,7 +9,7 @@ Press <kbd>B</kbd>, choose a building, then choose a lit hex. There's one buildi
 | Building | Build | Workers | What it does |
 |---|---|---|---|
 | **House** | 8 | none | Room for 3 more people |
-| **Harvester** | 6 | 1 | Gathers one element from its hex: the hex's amount **+ 3** a turn |
+| **Harvester** | 6 | 1 | Gathers one element from its hex, usually 4 to 7 a turn. Point at a hex to see how much |
 | **Mine** | 10 | 2 | Digs 16 a turn from a **surveyed** deposit, until it runs out. More from deeper layers |
 | **Farm** | 6 | 1 | 6 Food a turn from bare dirt. [Sparse worlds](setup.md#world-type) only |
 | **Road** | 2 (and 2 Road) | none | Joins more land to the city, and speeds up movement |
@@ -39,7 +39,7 @@ Press <kbd>B</kbd>, choose a building, then choose a lit hex. There's one buildi
 
 ## Good to know
 
-**Harvesters are steady, Mines are quick.** On a hex with 3 of an element, a Harvester gathers 6 a turn with one person, for ever. A Mine digs 16 with two people, so 8 each, but it runs out. Most deposits hold between 40 and 300. Mine for something you need a lot of soon, or can't find on the surface.
+**Harvesters are steady, Mines are quick.** On a good hex, a Harvester gathers 6 a turn with one person, for ever. A Mine digs 16 with two people, so 8 each, but it runs out. Most deposits hold between 40 and 300. Mine for something you need a lot of soon, or can't find on the surface.
 
 **Give a Mine somewhere to put it.** A city keeps only 15 of each element, and a Mine leaves in the ground whatever won't fit. Build a Warehouse for it, or spend as you dig. (Spare Food is never wasted: it makes the city grow.)
 

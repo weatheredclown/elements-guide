@@ -16,7 +16,7 @@ Advice rather than rules. It all follows from the numbers on the other pages.
 
 **Count people, not buildings.** People are what you're short of. Before you build, ask who's going to work there. If nobody is, build a House or a Colonist.
 
-**Put Harvesters on the best hexes.** Every Harvester gets +3 whatever the hex. A hex with 1 gives 4, and one with 3 gives 6: half as much again, from the same worker.
+**Put Harvesters on the best hexes.** Point at a hex to see what a Harvester there would bring in each turn. When you're placing one, every hex you can use shows its number. A 6 is half as much again as a 4, from the same worker.
 
 **Use roads to reach further.** A road costs 2 Build, 2 Road and no workers. If the best Food in sight is one hex beyond your town, pave towards it.
 

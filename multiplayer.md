@@ -14,7 +14,8 @@ Up to **five** people can play on the same local network. The computer plays any
 
 Players take turns, but you needn't sit and wait:
 
-- **Plan your turn.** Give orders to units, choose what to build and what to research. They're marked *planned*, and carried out when your turn starts.
+- **Plan your turn.** Choose what to build and what to research. They're marked *planned*, and carried out when your turn starts.
+- **Stop a unit** that's on its way somewhere: select it and press <kbd>Q</kbd>. Otherwise it walks on as your turn begins.
 - **Look around.** Every window works.
 - **Ask your First Minister** (<kbd>K</kbd>) what needs doing.
 - **Chat** (<kbd>Y</kbd>).
