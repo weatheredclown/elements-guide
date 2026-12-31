@@ -14,7 +14,7 @@ It also houses **3 people** and stores **15 of each element**.
 
 A city grows when it has all four of these:
 
-1. **Spare Food.** Each person eats **2** a turn. Whatever comes in above that fills the growth bar.
+1. **Spare Food.** Each person eats **2** a turn. Whatever comes in above that fills the growth bar. With little or nothing to spare, a city grows on **stored Food** instead, up to 4 a turn, and keeps the next meal back.
 2. **1 Living**, spent on each new person.
 3. **Housing.** 3 at the centre, and 3 more for each House.
 4. **Clean ground.** A city on clean land can hold up to **22** people. Poison in the soil beside the centre lowers that.
@@ -22,6 +22,8 @@ A city grows when it has all four of these:
 The bar needs **8, plus 4 for each person already there**. So going from 2 people to 3 takes 16 spare Food, and from 6 to 7 takes 32. Bigger cities grow more slowly, which is one good reason to have more of them.
 
 The city panel tells you which of the four is missing. If it won't grow, look there first.
+
+**A new city can't grow by itself.** Its centre gives 2 Food and its one person eats 2. Build a Food Harvester, or bring Food in: a **Scout** can [forage](units.md#peaceful-units) for it, and a **Carrier** can bring what another city has spare. That's enough to add people, but to keep them fed you'll need more Food coming in every turn.
 
 **If Food runs out**, the bar empties, and every second hungry turn the city loses a person. A starving city will even eat its own walls and buildings, if they're made of its Food.
 
@@ -43,7 +45,7 @@ Anyone left over is a **builder**, and speeds up whatever the city is making.
 
 Press <kbd>J</kbd> to see who works where. **Click a job to have it staffed first.** This is one of the most useful things in the game: a new Lab stands empty in a small city until you do it, because everything else comes first.
 
-Some buildings have nothing to do for now, and then nobody works there: a Harvester whose store is full, a Barracks when no soldiers are being trained, a mine that's dug out.
+Some buildings have nothing to do for now, and then nobody works there: a Harvester whose store is full (except Food: anyone free still works it, because the extra is growth), a Barracks when no soldiers are being trained, a mine that's dug out.
 
 ## Making things
 

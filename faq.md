@@ -3,7 +3,7 @@
 ## My city
 
 **Why has it stopped growing?**
-One of four things: no spare Food, no Living, no housing, or poisoned ground. The city panel says which. In a young city it's usually housing: build a House.
+One of four things: no Food to spare (or stored), no Living, no housing, or poisoned ground. The city panel says which. In a young city it's usually housing: build a House.
 
 **There's plenty of Food. Why is it stuck at 1 person?**
 Growing takes 1 Living as well. Check that you have some. If you've been training units, they've been using it.
