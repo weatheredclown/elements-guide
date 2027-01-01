@@ -2,7 +2,7 @@
 
 ## Technologies
 
-Press <kbd>T</kbd> to choose one. There are nine, and you can learn all of them.
+Press <kbd>T</kbd> to choose one. There are nine, and you can learn all of them. Point at one to see what it does.
 
 | Technology | Cost | Needs | What you get |
 |---|---|---|---|
@@ -14,7 +14,7 @@ Press <kbd>T</kbd> to choose one. There are nine, and you can learn all of them.
 | **Pathfinding** | 45 | | +1 move for every unit |
 | **Alloy Arms** | 50 | Masonry | Lancers |
 | **Core Tapping** | 90 | Deep Drilling | Mines reach the third layer, and dig 24 a turn there. Colossi |
-| **Transmutation** | 120 | Core Tapping, Toxin Scrubbing | Scrubbers turn poison into Food |
+| **Transmutation** | 120 | Core Tapping, Toxin Scrubbing | Every Toxic a Scrubber destroys, in the store or on the ground, becomes 1 Food |
 
 All nine cost 475 research. Each is worth 2 score, and **10 if you're the first race to learn it**.
 
