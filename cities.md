@@ -79,6 +79,6 @@ You need a Warehouse when:
 
 ## Poison in the city
 
-Your Toxic element can end up in your stores from trade, a Refinery or an enemy's Throwers. A city puts up with **3 for each person**. Over that, people start to die. Each turn it dumps 2 onto the edge of its land, which poisons that ground instead. A **Scrubber** destroys 4 a turn.
+Your Toxic element can end up in your stores from trade, a Refinery or an enemy's Throwers. A city puts up with **3 for each person**. Over that, people start to die. Each turn it dumps 2 onto the edge of its land, which poisons that ground instead. A **Scrubber** destroys 4 a turn. When the store is clear, it cleans the city's poisoned ground too, starting round the centre, where poison limits how many people can live there. Without one, poisoned ground only fades by 1 every 6 turns.
 
 **Next:** [Buildings](buildings.md)

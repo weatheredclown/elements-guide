@@ -16,7 +16,7 @@ Press <kbd>B</kbd>, choose a building, then choose a lit hex. There's one buildi
 | **Warehouse** | 8 | none | Stores 30 more of one element |
 | **Workshop** | 14 | 2 | +4 a turn to whatever the city is making |
 | **Refinery** | 18 | 2 | Runs a recipe you've found: up to 4 a turn |
-| **Scrubber** | 16 | 1 | Destroys 4 Toxic a turn. Needs *Toxin Scrubbing* |
+| **Scrubber** | 16 | 1 | Destroys 4 Toxic a turn: from the store first, then off the city's poisoned ground. Needs *Toxin Scrubbing* |
 
 ## Science and diplomacy
 
