@@ -29,7 +29,7 @@ It's your envoy as well. Take it into another race's city, or right beside it, a
 
 - **Survey** (<kbd>E</kbd>): shows what's under this hex and the ones around it
 - **Mine** (<kbd>R</kbd>): digs a mine here, for 6 Build
-- **Pave** (<kbd>V</kbd>): lays a road on this hex (press it twice) or one beside it, even outside your land
+- **Pave** (<kbd>V</kbd>): press it twice to pave this hex, or click one beside it, even outside your land. **Click a city or a hex further off and it lays the whole road by itself**, one hex a turn. Before you click, it shows the route and what it will cost. If you run out of Road it waits for more
 - **Bridge**: right-click a Barrier hex beside it. Costs 12 of your Road element
 - **Salvage**: right-click an enemy building, road or wall beside it, during a war, to strip it for materials
 - **Take down your own building** (<kbd>X</kbd>, twice): stand on it once nobody works there. If it has workers, click the building and stand it down first. You get its material back, 4 a turn
