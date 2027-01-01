@@ -52,6 +52,7 @@ Soldiers have three needs: **supply** (being near home, a Depot or a Fort), **Fu
 
 - Ordinary ground costs 1 move, rough ground 2, and high peaks 3. **A road costs half a move** whatever is under it, and anybody can use yours.
 - *Pathfinding* gives every unit +1 move.
+- *Trailcraft* makes rough ground cost 1 move and high peaks 2. Worth having early if a city sits in frost, forest, fen or crags. A unit with only 1 move gains nothing until you have *Pathfinding* too.
 - Every unit has 10 health. It heals 2 a turn, or 4 in one of your cities.
 - Right-click a faraway hex and a unit keeps walking there over the next turns.
 - <kbd>Q</kbd> makes a unit hold its ground and dig in, for +25% defence.
