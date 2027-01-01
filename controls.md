@@ -20,6 +20,7 @@
 | <kbd>K</kbd> | First Minister: advice, and your ruler |
 | <kbd>P</kbd> | Diplomacy |
 | <kbd>T</kbd> | Research |
+| <kbd>N</kbd> | All your units: health, where they are and what they're doing. Click one to go to it |
 | <kbd>C</kbd> | Elements: what everything is, to everyone |
 | <kbd>J</kbd> | Jobs in each city |
 | <kbd>L</kbd> | Colonies: what every city has stored, and what it's building |
