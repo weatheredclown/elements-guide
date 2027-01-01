@@ -10,7 +10,7 @@
 | **Move, attack, bridge, salvage** | Right click |
 | **End the turn** | <kbd>Enter</kbd> |
 | **Next unit** | <kbd>Space</kbd> |
-| **Next city** | <kbd>H</kbd> |
+| **Previous city, next city** | <kbd>,</kbd> and <kbd>.</kbd> (<kbd>H</kbd> is next, too) |
 | **Close, or open the menu** | <kbd>Esc</kbd> |
 
 ## Windows
@@ -21,7 +21,8 @@
 | <kbd>P</kbd> | Diplomacy |
 | <kbd>T</kbd> | Research |
 | <kbd>C</kbd> | Elements: what everything is, to everyone |
-| <kbd>J</kbd> | Jobs in this city |
+| <kbd>J</kbd> | Jobs in each city |
+| <kbd>L</kbd> | Colonies: what every city has stored, and what it's building |
 | **Wins** (by the scoreboard) | Who's closest to winning |
 
 They're all in one window, with tabs along the top.
