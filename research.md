@@ -27,7 +27,13 @@ Research is made from your **Tech** element, one for one.
 
 So a Lab needs feeding. One Lab uses roughly what one good Tech Harvester brings in. Together with their three workers, they're a real commitment for a small city.
 
-**Too much Tech?** The Research screen lets you spend spare Tech directly, at **3 for 1 point**. A Lab gets three times as much from it, but this is instant.
+**Hurry it with spare Tech.** Spare Tech can go straight into what you're researching, at **3 for 1 point**. There are three ways:
+
+- Click the yellow **+N** on the research bar at the top of the screen
+- In the Research window (<kbd>T</kbd>), press <kbd>F</kbd> or click **Hurry**. It shows what it costs and how much sooner you'll finish
+- In the same window, switch on **Spend spare Tech on research every turn**. It holds back when your Labs would soon use that Tech
+
+A Lab gets three times as much from each Tech, but this is instant.
 
 **Learned everything?** Labs have nothing left to study, so their people go to other work. Spare Tech can then go into great works, at 1 score for every 15. It also trades well.
 
